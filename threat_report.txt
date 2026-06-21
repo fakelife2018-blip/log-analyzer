@@ -1,0 +1,7 @@
+Threat Report - 2026-06-21 14:45:33
+
+Total entries: 12
+
+Suspicious IPs:
+  192.168.1.5 - 5 events
+  10.0.0.15 - 4 events
